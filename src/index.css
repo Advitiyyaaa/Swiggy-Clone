@@ -1,0 +1,33 @@
+@import "tailwindcss";
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.shimmer-bg {
+  background-image: linear-gradient(
+    to right,
+    rgb(240, 240, 240) 0%,
+    rgb(220, 220, 220) 20%,
+    rgb(240, 240, 240) 40%,
+    rgb(240, 240, 240) 100%
+  );
+  background-size: 800px 100%;
+  background-repeat: no-repeat;
+  animation: shimmer 2s linear infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+.hehe:hover{
+  color: #ff5200;
+}
